@@ -1,1 +1,1 @@
-"# linux-kernel-internals-exploration" 
+# linux-kernel-internals-exploration
